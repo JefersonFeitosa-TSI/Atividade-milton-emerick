@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <div class="coluna coluna-esquerda">
+       
+        <img src="img/logo_hidroponia.svg" alt="Logo do Sistema de Hidroponia" width="150px" />
+        
+        <ul>
+            <li>
+                <a href="#inicio">
+                    <iconify-icon icon="material-symbols:home-outline"></iconify-icon>
+                    Início                    
+                </a>
+            </li>
+            <li>
+                <a href="#sensores" id="btnSensores">
+                    <iconify-icon icon="fa-solid:cogs"></iconify-icon>
+                    Sensores
+                </a>
+            </li>
+            <li><a href="#informacoes">
+                <iconify-icon icon="ph:info-bold"></iconify-icon>
+                 Informações</a></li>
+            <li><a href="#sistemas">
+                <iconify-icon icon="tabler:plant"></iconify-icon>
+                 Sistemas</a></li>
+        </ul>
+    </div>
+    <div class="coluna coluna-direita">
+       
+       
+        <!-- Conteúdo da coluna direita -->
+         <div id="painelSensores" class="painel">
+            <button id="fecharPainel">✖</button>
+            <h1>Sensores</h1>
+            <h2>Sensores em Sistemas Hidropônicos</h2>
+            <p>Os sensores são fundamentais para monitorar e manter as condições ideais do sistema hidropônico. 
+               Eles garantem que as plantas recebam os nutrientes e o ambiente adequados para um crescimento saudável.</p>
+
+            <h3>🌡️ Sensor de Temperatura</h3>
+            <p>Mede a temperatura da solução nutritiva e do ambiente, ajudando a evitar estresse térmico nas plantas.</p>
+
+            <h3>💧 Sensor de Umidade</h3>
+            <p>Controla o nível de umidade no ar, essencial para equilibrar evaporação e transpiração.</p>
+
+            <h3>⚡ Sensor de Condutividade Elétrica (EC)</h3>
+            <p>Verifica a concentração de nutrientes dissolvidos na solução, garantindo a nutrição adequada.</p>
+
+            <h3>🧪 Sensor de pH</h3>
+            <p>Monitora a acidez ou alcalinidade da solução nutritiva, essencial para absorção eficiente dos nutrientes.</p>
+
+            <h3>☀️ Sensor de Luminosidade</h3>
+            <p>Mede a intensidade da luz recebida pelas plantas, auxiliando no controle da iluminação artificial.</p>
+        </div>
+    
+    </div>
+
+
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const btnSensores = document.getElementById("btnSensores");
+            const painel = document.getElementById("painelSensores");
+            const fecharPainel = document.getElementById("fecharPainel");
+
+            btnSensores.addEventListener("click", function(e) {
+                e.preventDefault();
+                painel.style.display = "block";
+            });
+
+            fecharPainel.addEventListener("click", function() {
+                painel.style.display = "none";
+            });
+        });
+    </script>
+   
+</body>
+</html>
